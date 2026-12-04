@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="public/mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -55,7 +55,10 @@ I built this website when I started learning React, to keep the gaming memories 
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`React` · `Vite` · `CSS` · `React Icons`
+- `React`: user interface
+- `Vite`: development server and build
+- `CSS`: styling
+- `React Icons`: icons
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -92,9 +95,9 @@ Open the app at [http://localhost:5173](http://localhost:5173).
 
 ## <a id="gallery"></a> 🖼️ Gallery
 
-<img src="public/md/20260301151036885.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
-<img src="public/md/20260301151036725.jpg" />
+<img src="readme-assets/gallery/02.jpg" />
 
 ## <a id="license"></a> 📄 License
 
@@ -103,5 +106,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

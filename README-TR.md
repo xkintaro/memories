@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="public/mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -55,7 +55,10 @@ Bu web sitesini React öğrenmeye başladığım dönemde, arkadaşlarımla biri
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`React` · `Vite` · `CSS` · `React Icons`
+- `React`: kullanıcı arayüzü
+- `Vite`: geliştirme sunucusu ve derleme
+- `CSS`: stil
+- `React Icons`: simgeler
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -92,9 +95,9 @@ Uygulamayı şu adreste açın: [http://localhost:5173](http://localhost:5173).
 
 ## <a id="gallery"></a> 🖼️ Galeri
 
-<img src="public/md/20260301151036885.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
-<img src="public/md/20260301151036725.jpg" />
+<img src="readme-assets/gallery/02.jpg" />
 
 ## <a id="license"></a> 📄 Lisans
 
@@ -103,5 +106,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
